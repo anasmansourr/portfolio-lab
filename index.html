@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anas Mansour Portfolio</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f3f4f6;
+}
+
+/* Header */
+
+header{
+background:#1e3a8a;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+/* Sections */
+
+section{
+padding:40px;
+text-align:center;
+}
+
+/* Projects */
+
+.projects{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.project-card{
+background:white;
+padding:25px;
+width:220px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:scale(1.05);
+}
+
+/* Contact */
+
+.contact-form{
+max-width:400px;
+margin:auto;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+background:#2563eb;
+color:white;
+padding:10px;
+border:none;
+width:100%;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1d4ed8;
+}
+
+/* Footer */
+
+footer{
+background:#1e3a8a;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Anas Mansour</h1>
+<p>Computer Science Student | Web Development Enthusiast</p>
+
+<nav>
+<a href="#about">About Me</a>
+<a href="#projects">My Work</a>
+<a href="#contact">Get In Touch</a>
+</nav>
+
+</header>
+
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+Hi! I'm Anas Mansour, a computer science student interested in web development.<br>
+I enjoy building websites and learning new technologies.
+</p>
+
+</section>
+
+
+<section id="projects">
+
+<h2>My Work</h2>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>Weather App</h3>
+<p>A small web application that displays weather information.</p>
+</div>
+
+<div class="project-card">
+<h3>To Do List</h3>
+<p>A task management website built using HTML and JavaScript.</p>
+</div>
+
+<div class="project-card">
+<h3>Portfolio Website</h3>
+<p>A personal website created to showcase my projects.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<h2> Contact Me </h2>
+
+<div class="contact-form">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button>Send Message</button>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>Created by Anas Mansour | 2026</p>
+
+</footer>
+
+</body>
+</html>
